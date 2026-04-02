@@ -112,7 +112,7 @@ Since SARD is a YOLO-format detection dataset with six classes — Running, Walk
 2. convert the YOLO labels into short SAR-specific text captions,
 3. run stage 2 on that converted SARD subset.
 
-This is more practical than trying to fine-tune a large VLM end to end. Roboflow's SARD page lists roughly 1.3k train images, 0.3k valid images, and the six posture/activity classes, which is a manageable second-stage adaptation dataset. citeturn587516search2turn587516search4
+This is more practical than trying to fine-tune a large VLM end to end. Roboflow's SARD page lists roughly 1.3k train images, 0.3k valid images, and the six posture/activity classes, which is a manageable second-stage adaptation dataset.
 
 ### Expected SARD export layout
 
